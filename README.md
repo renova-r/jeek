@@ -4,6 +4,10 @@ A Fast and Scalable Joint Estimator for Integrating Additional Knowledge in Lear
 
 Compatibility updates by Renova.
 
+## Changes in 1.1.1.9002
+
+- Declares parallel under Imports to match the existing namespace import and parallel solver.
+
 ## Changes in 1.1.1.9001
 
 - Updates the DESCRIPTION metadata fields `BugReports`, `Date`, `Description`.
